@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="Assets/terminal-top.svg" width="100%" alt="Windows PowerShell window: Deepak T A, AI and Data Science undergrad, aspiring AI/ML Engineer. Python, Java, SQL. Learning ML, FastAPI, Docker, AWS, DSA." />
@@ -16,6 +17,16 @@
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=deepakarult&theme=midnight-purple&hide_border=true&background=0D0618&ring=C084FC&fire=A855F7&currStreakLabel=C084FC" alt="GitHub streak"/>
+
+</div>
+
+---
+
+## GITHUB METRICS
+
+<div align="center">
+
+<img src="./metrics.svg" width="100%" alt="GitHub Metrics Dashboard"/>
 
 </div>
 
