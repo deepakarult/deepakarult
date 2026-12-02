@@ -13,11 +13,11 @@
 
 </div>
 
----
+<div align="center">
 
-| Stats | Languages & Streak |
-| :---- | :----------------- |
-| <img src="https://github-readme-stats.vercel.app/api?username=deepakarult&show_icons=true&hide_border=true&bg_color=0D0618&title_color=C084FC&icon_color=A855F7&text_color=E9D5FF&rank_icon=github" alt="GitHub stats"/> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepakarult&layout=compact&hide_border=true&bg_color=0D0618&title_color=C084FC&text_color=E9D5FF" alt="Top languages"/><br/><img src="https://streak-stats.demolab.com?user=deepakarult&theme=midnight-purple&hide_border=true&background=0D0618&ring=C084FC&fire=A855F7&currStreakLabel=C084FC" alt="GitHub streak"/> |
+<img src="https://streak-stats.demolab.com?user=deepakarult&theme=midnight-purple&hide_border=true&background=0D0618&ring=C084FC&fire=A855F7&currStreakLabel=C084FC" alt="GitHub streak"/>
+
+</div>
 
 ---
 
