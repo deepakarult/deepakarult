@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540" font-family="'Cascadia Code','Cascadia Mono',Consolas,'Courier New',monospace" font-size="17">
+  <rect x="2" y="2" width="896" height="536" rx="12" fill="#0D0618" stroke="#35105C" stroke-width="2"/>
+  <path d="M2 14a12 12 0 0 1 12-12h872a12 12 0 0 1 12 12v30H2z" fill="#1A0B2E"/>
+  <rect x="14" y="8" width="190" height="36" rx="8" fill="#0D0618"/>
+  <text x="30" y="31" fill="#C084FC" font-size="14">❯_  Windows PowerShell</text>
+  <text x="222" y="31" fill="#6B4C8F" font-size="18">+</text>
+  <text x="790" y="31" fill="#C084FC" font-size="16">—</text>
+  <rect x="826" y="16" width="13" height="13" fill="none" stroke="#C084FC" stroke-width="1.6"/>
+  <text x="862" y="31" fill="#C084FC" font-size="16">✕</text>
+
+  <text x="34" y="86" fill="#A855F7">PS C:\Users\deepak&gt;</text>
+  <text x="250" y="86" fill="#E9D5FF">whoami</text>
+  <text x="34" y="114" fill="#E9D5FF">Deepak T A. AI &amp; Data Science undergrad. Aspiring AI/ML Engineer.</text>
+
+  <text x="34" y="160" fill="#A855F7">PS C:\Users\deepak&gt;</text>
+  <text x="250" y="160" fill="#E9D5FF">winfetch</text>
+
+  <g transform="translate(40,190)">
+    <rect x="0"  y="0"  width="62" height="62" fill="#C084FC"/>
+    <rect x="68" y="0"  width="62" height="62" fill="#A855F7"/>
+    <rect x="0"  y="68" width="62" height="62" fill="#8A2BE2"/>
+    <rect x="68" y="68" width="62" height="62" fill="#35105C"/>
+  </g>
+
+  <text x="210" y="208" fill="#C084FC" font-weight="bold">deepak@windows</text>
+  <text x="210" y="228" fill="#35105C">──────────────────────────────────</text>
+  <text x="210" y="256" fill="#A855F7">OS</text>       <text x="330" y="256" fill="#E9D5FF">Windows 11</text>
+  <text x="210" y="284" fill="#A855F7">Role</text>     <text x="330" y="284" fill="#E9D5FF">AI &amp; Data Science Undergrad</text>
+  <text x="210" y="312" fill="#A855F7">Aiming</text>   <text x="330" y="312" fill="#E9D5FF">AI / ML Engineer</text>
+  <text x="210" y="340" fill="#A855F7">Stack</text>    <text x="330" y="340" fill="#E9D5FF">Python · Java · SQL</text>
+  <text x="210" y="368" fill="#A855F7">Learning</text> <text x="330" y="368" fill="#E9D5FF">ML · FastAPI · Docker · AWS · DSA</text>
+  <text x="210" y="396" fill="#A855F7">Editor</text>   <text x="330" y="396" fill="#E9D5FF">VS Code</text>
+  <text x="210" y="424" fill="#A855F7">Mindset</text>  <text x="330" y="424" fill="#E9D5FF">Build. Break. Learn. Repeat.</text>
+
+  <g transform="translate(210,442)">
+    <rect x="0"   width="26" height="14" fill="#090014"/><rect x="26"  width="26" height="14" fill="#35105C"/>
+    <rect x="52"  width="26" height="14" fill="#6D28D9"/><rect x="78"  width="26" height="14" fill="#8A2BE2"/>
+    <rect x="104" width="26" height="14" fill="#A855F7"/><rect x="130" width="26" height="14" fill="#C084FC"/>
+    <rect x="156" width="26" height="14" fill="#E9D5FF"/>
+  </g>
+
+  <text x="34" y="500" fill="#A855F7">PS C:\Users\deepak&gt;</text>
+  <text x="250" y="500" fill="#E9D5FF">Get-Status</text>
+  <circle cx="44" cy="522" r="5" fill="#86EFAC">
+    <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="60" y="527" fill="#E9D5FF" font-size="15">open to internships and opportunities</text>
+  <rect x="440" y="512" width="10" height="18" fill="#C084FC">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
